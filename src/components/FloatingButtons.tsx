@@ -7,7 +7,7 @@ const FloatingButtons = () => {
   const toggleMenu = () => setIsOpen(!isOpen);
 
   return (
-    <div className="fixed bottom-2 right-2 z-50">
+    <div className="fixed bottom-0 right-0 z-50 m-2">
       <div className={`space-y-3 transition-all duration-300 ${isOpen ? 'opacity-100 transform translate-y-0' : 'opacity-0 transform translate-y-4 pointer-events-none'}`}>
         <a 
           href="https://wa.link/1rbn3r" 
