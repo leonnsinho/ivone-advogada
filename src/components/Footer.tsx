@@ -1,18 +1,20 @@
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-white py-8">
+    <footer className="bg-gray-900 text-white py-8 pb-24 sm:pb-8">
       <div className="container mx-auto px-4 sm:px-6">
-        <div className="flex flex-col md:flex-row justify-between items-center text-sm space-y-4 md:space-y-0">
-          <div className="text-center md:text-left">
+        <div className="flex flex-col items-center space-y-6">
+          {/* Copyright centralizado no topo */}
+          <div className="text-center">
             <p className="text-gray-300 text-xs sm:text-sm">
               © {new Date().getFullYear()} Velasque & Osório Advogados Associados.
             </p>
-            <p className="text-gray-300 text-xs sm:text-sm mt-1 md:mt-0 md:inline md:ml-1">
+            <p className="text-gray-300 text-xs sm:text-sm mt-1">
               Todos os direitos reservados.
             </p>
           </div>
           
-          <div className="text-gray-400 text-center md:text-right">
+          {/* Designed by na parte inferior */}
+          <div className="text-gray-400 text-center">
             <p className="text-xs sm:text-sm">
               Designed by{' '}
               <a 

@@ -18,31 +18,28 @@ const WhatsAppIcon = ({ size = 24, className = "" }) => (
 );
 
 const Hero = () => {
-  const [isOnline, setIsOnline] = useState(true); // FORÇADO PARA TESTE
+  const [isOnline, setIsOnline] = useState(false);
 
   useEffect(() => {
     const checkBusinessHours = () => {
-      // COMENTADO PARA TESTE - sempre online
-      // const now = new Date();
-      // const currentDay = now.getDay(); // 0 = Sunday, 1 = Monday, ..., 6 = Saturday
-      // const currentTime = now.getHours() * 60 + now.getMinutes(); // Convert to minutes
+      const now = new Date();
+      const currentDay = now.getDay(); // 0 = Sunday, 1 = Monday, ..., 6 = Saturday
+      const currentTime = now.getHours() * 60 + now.getMinutes(); // Convert to minutes
       
-      // // Monday to Friday (1-5)
-      // if (currentDay >= 1 && currentDay <= 5) {
-      //   const morningStart = 8 * 60 + 30; // 08:30
-      //   const morningEnd = 12 * 60; // 12:00
-      //   const afternoonStart = 13 * 60 + 30; // 13:30
-      //   const afternoonEnd = 18 * 60; // 18:00
+      // Monday to Friday (1-5)
+      if (currentDay >= 1 && currentDay <= 5) {
+        const morningStart = 8 * 60 + 30; // 08:30
+        const morningEnd = 12 * 60; // 12:00
+        const afternoonStart = 13 * 60 + 30; // 13:30
+        const afternoonEnd = 18 * 60; // 18:00
         
-      //   const isInMorningShift = currentTime >= morningStart && currentTime <= morningEnd;
-      //   const isInAfternoonShift = currentTime >= afternoonStart && currentTime <= afternoonEnd;
+        const isInMorningShift = currentTime >= morningStart && currentTime <= morningEnd;
+        const isInAfternoonShift = currentTime >= afternoonStart && currentTime <= afternoonEnd;
         
-      //   setIsOnline(isInMorningShift || isInAfternoonShift);
-      // } else {
-      //   setIsOnline(false);
-      // }
-      
-      setIsOnline(true); // SEMPRE ONLINE PARA TESTE
+        setIsOnline(isInMorningShift || isInAfternoonShift);
+      } else {
+        setIsOnline(false);
+      }
     };
 
     // Check immediately

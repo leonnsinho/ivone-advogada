@@ -73,6 +73,14 @@ const Navbar = () => {
               Áreas de Atuação
             </button>
             <button 
+              onClick={() => scrollToSection('depoimentos')}
+              className={`transition-colors duration-300 hover:text-[#AD0F0C] ${
+                isScrolled ? 'text-gray-700' : 'text-white'
+              }`}
+            >
+              Depoimentos
+            </button>
+            <button 
               onClick={() => scrollToSection('localizacao')}
               className={`transition-colors duration-300 hover:text-[#AD0F0C] ${
                 isScrolled ? 'text-gray-700' : 'text-white'
@@ -159,6 +167,14 @@ const Navbar = () => {
             >
               <div className="w-1 h-6 bg-transparent group-hover:bg-[#8D0301] transition-colors duration-300"></div>
               <span className="text-lg font-medium">Áreas de Atuação</span>
+            </button>
+            
+            <button 
+              onClick={() => scrollToSection('depoimentos')}
+              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group"
+            >
+              <div className="w-1 h-6 bg-transparent group-hover:bg-[#8D0301] transition-colors duration-300"></div>
+              <span className="text-lg font-medium">Depoimentos</span>
             </button>
             
             <button 

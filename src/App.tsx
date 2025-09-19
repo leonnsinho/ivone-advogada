@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import PracticeAreas from './components/PracticeAreas';
 import Differentials from './components/Differentials';
+import Reviews from './components/Reviews';
 import Locations from './components/Locations';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -17,6 +18,7 @@ function App() {
       <About />
       <PracticeAreas />
       <Differentials />
+      <Reviews />
       <Locations />
       <Contact />
       <Footer />
