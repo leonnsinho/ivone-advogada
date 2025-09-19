@@ -40,11 +40,6 @@ const Locations = () => {
                     <h3 className="text-2xl font-bold text-gray-900">
                       {location.city}
                     </h3>
-                    {location.isMain && (
-                      <span className="text-sm bg-[#8D0301] text-white px-2 py-1 mt-1 inline-block">
-                        Escritório Principal
-                      </span>
-                    )}
                   </div>
                 </div>
                 
