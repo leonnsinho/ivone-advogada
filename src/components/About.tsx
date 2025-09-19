@@ -18,9 +18,9 @@ const About = () => {
             <div className="lg:col-span-1">
               <div className="relative">
                 <img 
-                  src="/ivone.jpg" 
+                  src="/ivone sem fundo.png" 
                   alt="Ivone Teixeira - Advogada OAB/RS 29.498" 
-                  className="w-full max-w-xl mx-auto rounded-lg shadow-xl object-cover"
+                  className="w-full max-w-2xl mx-auto rounded-lg object-cover"
                   style={{ 
                     aspectRatio: '3/4',
                     objectPosition: 'center top',
