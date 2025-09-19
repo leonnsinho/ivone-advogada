@@ -6,8 +6,22 @@ const FloatingButtons = () => {
 
   const toggleMenu = () => setIsOpen(!isOpen);
 
+  // Debug log
+  console.log('FloatingButtons renderizado');
+
   return (
-    <div className="fixed bottom-0 right-0 z-50 m-2">
+    <>
+      <style>{`
+        .floating-button-container {
+          position: fixed !important;
+          bottom: 20px !important;
+          right: 20px !important;
+          left: auto !important;
+          z-index: 9999 !important;
+          background-color: rgba(255,0,0,0.3) !important;
+        }
+      `}</style>
+      <div className="floating-button-container">
       <div className={`space-y-3 transition-all duration-300 ${isOpen ? 'opacity-100 transform translate-y-0' : 'opacity-0 transform translate-y-4 pointer-events-none'}`}>
         <a 
           href="https://wa.link/1rbn3r" 
@@ -36,7 +50,8 @@ const FloatingButtons = () => {
       >
         {isOpen ? <X className="h-6 w-6" /> : <MessageCircle className="h-6 w-6" />}
       </button>
-    </div>
+      </div>
+    </>
   );
 };
 
