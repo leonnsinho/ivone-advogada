@@ -6,6 +6,7 @@ import PracticeAreas from './components/PracticeAreas';
 import Differentials from './components/Differentials';
 import Locations from './components/Locations';
 import Contact from './components/Contact';
+import Footer from './components/Footer';
 import SocialButton from './components/SocialButton';
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
       <Differentials />
       <Locations />
       <Contact />
+      <Footer />
       <SocialButton />
     </div>
   );
