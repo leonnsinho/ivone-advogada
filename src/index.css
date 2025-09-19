@@ -1,3 +1,19 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+#floating-buttons-unique {
+  position: fixed !important;
+  bottom: 20px !important;
+  right: 20px !important;
+  left: unset !important;
+  top: unset !important;
+  z-index: 99999 !important;
+  background-color: rgba(255,0,0,0.8) !important;
+  width: 80px !important;
+  height: 80px !important;
+  transform: none !important;
+  margin: 0 !important;
+  padding: 10px !important;
+  border: 3px solid yellow !important;
+}

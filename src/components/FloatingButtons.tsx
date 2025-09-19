@@ -7,27 +7,9 @@ const FloatingButtons = () => {
   const toggleMenu = () => setIsOpen(!isOpen);
 
   return (
-    <>
-      <style>{`
-        #floating-buttons-unique {
-          position: fixed !important;
-          bottom: 20px !important;
-          right: 20px !important;
-          left: unset !important;
-          top: unset !important;
-          z-index: 99999 !important;
-          background-color: rgba(255,0,0,0.5) !important;
-          width: 60px !important;
-          height: 60px !important;
-          transform: none !important;
-          margin: 0 !important;
-          padding: 0 !important;
-        }
-      `}</style>
-      <div id="floating-buttons-unique">
-        <div style={{ color: 'white', fontSize: '12px' }}>TESTE</div>
-      </div>
-    </>
+    <div id="floating-buttons-unique">
+      <div style={{ color: 'white', fontSize: '14px', fontWeight: 'bold' }}>TESTE CANTO DIREITO</div>
+    </div>
   );
 };
 
