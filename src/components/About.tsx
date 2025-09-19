@@ -13,11 +13,33 @@ const About = () => {
             <div className="w-24 h-1 bg-[#AD0F0C] mx-auto"></div>
           </div>
           
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                Ivone Teixeira
-              </h3>
+          <div className="grid lg:grid-cols-3 gap-12 items-start">
+            {/* Foto da Advogada */}
+            <div className="lg:col-span-1">
+              <div className="relative">
+                <img 
+                  src="/ivone.jpg" 
+                  alt="Ivone Teixeira - Advogada OAB/RS 29.498" 
+                  className="w-full max-w-md mx-auto rounded-lg shadow-xl object-cover"
+                  style={{ aspectRatio: '3/4' }}
+                />
+                <div className="absolute -bottom-6 -right-6 bg-[#8D0301] text-white p-4 rounded-lg shadow-lg">
+                  <p className="font-bold text-sm">OAB/RS</p>
+                  <p className="text-xl font-bold">29.498</p>
+                </div>
+              </div>
+            </div>
+            
+            {/* Informações da Advogada */}
+            <div className="lg:col-span-2 space-y-6">
+              <div>
+                <h3 className="text-3xl font-bold text-[#8D0301] mb-4">
+                  Ivone Teixeira
+                </h3>
+                <p className="text-lg text-gray-600 mb-6">
+                  Advogada • Sócia-fundadora Velasque & Osório Advogados
+                </p>
+              </div>
               
               <p className="text-lg text-gray-700 leading-relaxed">
                 Formada em <strong>Ciências Jurídicas pela FURG</strong> e inscrita na 
@@ -31,46 +53,44 @@ const About = () => {
                 processos administrativos com excelência e agilidade na obtenção de resultados.
               </p>
               
-              <div className="bg-gray-50 p-6 border-l-4 border-[#8D0301]">
-                <p className="text-[#71271B] font-semibold text-lg">
+              <div className="bg-gradient-to-r from-[#8D0301]/10 to-[#AD0F0C]/5 p-6 rounded-lg border-l-4 border-[#8D0301]">
+                <p className="text-[#71271B] font-semibold text-lg italic">
                   "Compromisso com a ética, dedicação total aos casos e busca 
                   incessante pelos melhores resultados para nossos clientes."
                 </p>
               </div>
-            </div>
-            
-            <div className="grid gap-6">
-              <div className="bg-gray-50 p-6">
-                <div className="flex items-center mb-4">
-                  <Award className="h-8 w-8 text-[#8D0301] mr-3" />
-                  <h4 className="text-xl font-bold text-gray-900">Experiência Comprovada</h4>
-                </div>
-                <p className="text-gray-700">
-                  Anos de experiência em direito trabalhista, civil e da saúde, 
-                  com histórico sólido de casos bem-sucedidos.
-                </p>
-              </div>
               
-              <div className="bg-gray-50 p-6">
-                <div className="flex items-center mb-4">
-                  <Users className="h-8 w-8 text-[#8D0301] mr-3" />
-                  <h4 className="text-xl font-bold text-gray-900">Atendimento Personalizado</h4>
+              {/* Cards de Características */}
+              <div className="grid md:grid-cols-3 gap-4 mt-8">
+                <div className="bg-white p-4 rounded-lg shadow-md border border-gray-100">
+                  <div className="flex items-center mb-3">
+                    <Award className="h-6 w-6 text-[#8D0301] mr-2" />
+                    <h4 className="font-bold text-gray-900 text-sm">Experiência</h4>
+                  </div>
+                  <p className="text-gray-600 text-sm">
+                    Histórico sólido em direito trabalhista, civil e da saúde.
+                  </p>
                 </div>
-                <p className="text-gray-700">
-                  Cada cliente recebe atenção individual e estratégias 
-                  jurídicas personalizadas para sua situação específica.
-                </p>
-              </div>
-              
-              <div className="bg-gray-50 p-6">
-                <div className="flex items-center mb-4">
-                  <Target className="h-8 w-8 text-[#8D0301] mr-3" />
-                  <h4 className="text-xl font-bold text-gray-900">Foco em Resultados</h4>
+                
+                <div className="bg-white p-4 rounded-lg shadow-md border border-gray-100">
+                  <div className="flex items-center mb-3">
+                    <Users className="h-6 w-6 text-[#8D0301] mr-2" />
+                    <h4 className="font-bold text-gray-900 text-sm">Personalizado</h4>
+                  </div>
+                  <p className="text-gray-600 text-sm">
+                    Atenção individual e estratégias específicas para cada cliente.
+                  </p>
                 </div>
-                <p className="text-gray-700">
-                  Abordagem estratégica e eficiente, priorizando soluções 
-                  rápidas e eficazes para cada demanda jurídica.
-                </p>
+                
+                <div className="bg-white p-4 rounded-lg shadow-md border border-gray-100">
+                  <div className="flex items-center mb-3">
+                    <Target className="h-6 w-6 text-[#8D0301] mr-2" />
+                    <h4 className="font-bold text-gray-900 text-sm">Resultados</h4>
+                  </div>
+                  <p className="text-gray-600 text-sm">
+                    Foco em soluções rápidas e eficazes para cada demanda.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
