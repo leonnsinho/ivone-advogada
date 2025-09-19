@@ -1,5 +1,5 @@
 import React from 'react';
-import { MessageCircle, Scale } from 'lucide-react';
+import { MessageCircle } from 'lucide-react';
 
 const Hero = () => {
   return (
@@ -9,7 +9,11 @@ const Hero = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center text-white">
           <div className="mb-8">
-            <Scale className="h-16 w-16 mx-auto mb-6 text-white/90" />
+            <img 
+              src="/logo1.png" 
+              alt="Ivone Teixeira Advogada" 
+              className="h-24 w-auto mx-auto mb-6 object-contain"
+            />
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">

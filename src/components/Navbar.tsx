@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Scale, Phone } from 'lucide-react';
+import { Phone } from 'lucide-react';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -29,9 +29,11 @@ const Navbar = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <Scale className={`h-8 w-8 transition-colors duration-300 ${
-              isScrolled ? 'text-[#8D0301]' : 'text-white'
-            }`} />
+            <img 
+              src="/isotipo.png" 
+              alt="Ivone Teixeira Advogada" 
+              className="h-10 w-10 object-contain"
+            />
             <div>
               <h1 className={`text-xl font-bold transition-colors duration-300 ${
                 isScrolled ? 'text-[#8D0301]' : 'text-white'
