@@ -20,10 +20,11 @@ const About = () => {
                 <img 
                   src="/ivone.jpg" 
                   alt="Ivone Teixeira - Advogada OAB/RS 29.498" 
-                  className="w-full max-w-lg mx-auto rounded-lg shadow-xl object-cover"
+                  className="w-full max-w-xl mx-auto rounded-lg shadow-xl object-cover"
                   style={{ 
                     aspectRatio: '3/4',
-                    objectPosition: '50% 2px' 
+                    objectPosition: 'center top',
+                    transform: 'translateY(-2px)'
                   }}
                 />
                 <div className="absolute -bottom-6 -right-6 bg-[#8D0301] text-white p-4 rounded-lg shadow-lg">
