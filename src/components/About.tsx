@@ -13,30 +13,20 @@ const About = () => {
             <div className="w-24 h-1 bg-[#AD0F0C] mx-auto"></div>
           </div>
           
-          <div className="grid lg:grid-cols-3 gap-12 items-start">
+          <div className="grid lg:grid-cols-2 gap-12 items-start">
             {/* Foto da Advogada */}
             <div className="lg:col-span-1">
               <div className="relative">
                 <img 
                   src="/ivone sem fundo.png" 
                   alt="Ivone Teixeira - Advogada OAB/RS 29.498" 
-                  className="w-full mx-auto rounded-lg object-cover"
-                  style={{ 
-                    aspectRatio: '3/4',
-                    objectPosition: 'center top',
-                    transform: 'translateY(-2px)',
-                    minWidth: '400px'
-                  }}
+                  className="w-full mx-auto rounded-lg object-contain"
                 />
-                <div className="absolute -bottom-6 -right-6 bg-[#8D0301] text-white p-4 rounded-lg shadow-lg">
-                  <p className="font-bold text-sm">OAB/RS</p>
-                  <p className="text-xl font-bold">29.498</p>
-                </div>
               </div>
             </div>
             
             {/* Informações da Advogada */}
-            <div className="lg:col-span-2 space-y-6">
+            <div className="lg:col-span-1 space-y-6">
               <div>
                 <h3 className="text-3xl font-bold text-[#8D0301] mb-4">
                   Ivone Teixeira
