@@ -74,7 +74,7 @@ const PracticeAreas = () => {
     {
       icon: WorkIcon,
       title: 'Direito do Trabalho',
-      description: 'Defesa completa dos direitos dos trabalhadores, incluindo consultivo e contencioso. Rescisões, horas extras, assédio moral, adicional de insalubridade e demais questões trabalhistas.',
+      description: 'Defesa completa dos direitos dos trabalhadores, incluindo reconhecimento de vínculo de emprego, verbas rescisórias, horas extras, diferenças salariais, desvio de função, rescisão indireta, adicional de insalubridade e periculosidade.',
       highlights: ['Consultivo e Contencioso', 'Defesa dos Trabalhadores', 'Rescisões e Verbas']
     },
     {

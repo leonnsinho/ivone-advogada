@@ -19,7 +19,7 @@ const About = () => {
               <div className="relative">
                 <img 
                   src="/ivone sem fundo.png" 
-                  alt="Ivone Teixeira - Advogada OAB/RS 29.498" 
+                  alt="Ivone Velasque - Advogada OAB/RS 29.498" 
                   className="w-full mx-auto rounded-lg object-contain"
                 />
               </div>
@@ -29,7 +29,7 @@ const About = () => {
             <div className="lg:col-span-1 space-y-6">
               <div>
                 <h3 className="text-3xl font-bold text-[#8D0301] mb-4">
-                  Ivone Teixeira
+                  Ivone Velasque
                 </h3>
                 <p className="text-lg text-gray-600 mb-6">
                   Advogada • Sócia-fundadora Velasque & Osório Advogados
@@ -43,9 +43,7 @@ const About = () => {
               </p>
               
               <p className="text-lg text-gray-700 leading-relaxed">
-                Minha atuação é focada na <strong>defesa dos direitos dos clientes</strong> 
-                através de orientação jurídica abrangente, negociações estratégicas e 
-                processos administrativos com excelência e agilidade na obtenção de resultados.
+                Minha atuação é focada na <strong>defesa dos direitos dos clientes</strong> através de orientação jurídica abrangente, negociações estratégicas e processos administrativos com excelência e agilidade na obtenção de resultados.
               </p>
               
               <div className="bg-gradient-to-r from-[#8D0301]/10 to-[#AD0F0C]/5 p-6 rounded-lg border-l-4 border-[#8D0301]">

@@ -131,7 +131,7 @@ const Contact = () => {
           
           <div className="mt-8 text-white/80">
             <p className="mb-2">
-              <strong>Ivone Teixeira</strong> • OAB/RS 29.498
+              <strong>Ivone Velasque</strong> • OAB/RS 29.498
             </p>
             <p>
               Sócia-fundadora Velasque & Osório Advogados Associados
