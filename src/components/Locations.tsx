@@ -118,7 +118,7 @@ const Locations = () => {
                   className="w-full bg-[#8D0301] hover:bg-[#AD0F0C] text-white py-3 px-6 transition-all duration-300 flex items-center justify-center space-x-2"
                 >
                   <WhatsAppIcon className="h-4 w-4" />
-                  <span>Agendar Consulta neste Escritório</span>
+                                    <span>Fale com um Especialista neste Escritório</span>
                 </a>
               </div>
             ))}
@@ -152,7 +152,7 @@ const Locations = () => {
                   rel="noopener noreferrer"
                   className="text-[#8D0301] hover:text-[#AD0F0C] font-medium"
                 >
-                  Falar Agora
+                  Fale com um Especialista neste Escritório
                 </a>
                 <p className="text-sm text-gray-600 mt-1">Resposta mais rápida</p>
               </div>

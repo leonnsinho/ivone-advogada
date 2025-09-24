@@ -57,12 +57,12 @@ const Navbar = () => {
           {/* Menu Desktop */}
           <div className="hidden md:flex items-center space-x-8">
             <button 
-              onClick={() => scrollToSection('sobre')}
+              onClick={() => scrollToSection('inicio')}
               className={`transition-colors duration-300 hover:text-[#AD0F0C] ${
                 isScrolled ? 'text-gray-700' : 'text-white'
               }`}
             >
-              Sobre
+              Início
             </button>
             <button 
               onClick={() => scrollToSection('areas')}
@@ -70,7 +70,15 @@ const Navbar = () => {
                 isScrolled ? 'text-gray-700' : 'text-white'
               }`}
             >
-              Áreas de Atuação
+              Trabalhista
+            </button>
+            <button 
+              onClick={() => scrollToSection('diferenciais')}
+              className={`transition-colors duration-300 hover:text-[#AD0F0C] ${
+                isScrolled ? 'text-gray-700' : 'text-white'
+              }`}
+            >
+              Por Que Escolher
             </button>
             <button 
               onClick={() => scrollToSection('depoimentos')}
@@ -78,7 +86,7 @@ const Navbar = () => {
                 isScrolled ? 'text-gray-700' : 'text-white'
               }`}
             >
-              Depoimentos
+              Avaliações
             </button>
             <button 
               onClick={() => scrollToSection('localizacao')}
@@ -87,6 +95,22 @@ const Navbar = () => {
               }`}
             >
               Escritórios
+            </button>
+            <button 
+              onClick={() => scrollToSection('sobre')}
+              className={`transition-colors duration-300 hover:text-[#AD0F0C] ${
+                isScrolled ? 'text-gray-700' : 'text-white'
+              }`}
+            >
+              Sobre
+            </button>
+            <button 
+              onClick={() => scrollToSection('contato')}
+              className={`transition-colors duration-300 hover:text-[#AD0F0C] ${
+                isScrolled ? 'text-gray-700' : 'text-white'
+              }`}
+            >
+              Contato
             </button>
           </div>
 
@@ -123,7 +147,7 @@ const Navbar = () => {
         )}
 
         {/* Sidebar Mobile */}
-        <div className={`fixed top-0 right-0 h-full w-80 bg-white shadow-2xl z-50 md:hidden transform transition-all duration-300 ease-in-out ${
+        <div className={`fixed top-0 right-0 h-full w-80 bg-white shadow-2xl z-50 md:hidden transform transition-all duration-300 ease-in-out overflow-y-auto ${
           isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
         }`}>
           {/* Header do Sidebar */}
@@ -152,37 +176,61 @@ const Navbar = () => {
           </div>
 
           {/* Menu Items */}
-          <div className="flex flex-col p-6 space-y-6">
+          <div className="flex flex-col p-4 space-y-4 pb-32">
             <button 
-              onClick={() => scrollToSection('sobre')}
-              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group"
+              onClick={() => scrollToSection('inicio')}
+              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group py-2"
             >
               <div className="w-1 h-6 bg-transparent group-hover:bg-[#8D0301] transition-colors duration-300"></div>
-              <span className="text-lg font-medium">Sobre a Advogada</span>
+              <span className="text-base font-medium">Início</span>
             </button>
             
             <button 
               onClick={() => scrollToSection('areas')}
-              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group"
+              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group py-2"
             >
               <div className="w-1 h-6 bg-transparent group-hover:bg-[#8D0301] transition-colors duration-300"></div>
-              <span className="text-lg font-medium">Áreas de Atuação</span>
+              <span className="text-base font-medium">Trabalhista</span>
+            </button>
+            
+            <button 
+              onClick={() => scrollToSection('diferenciais')}
+              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group py-2"
+            >
+              <div className="w-1 h-6 bg-transparent group-hover:bg-[#8D0301] transition-colors duration-300"></div>
+              <span className="text-base font-medium">Por Que Escolher</span>
             </button>
             
             <button 
               onClick={() => scrollToSection('depoimentos')}
-              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group"
+              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group py-2"
             >
               <div className="w-1 h-6 bg-transparent group-hover:bg-[#8D0301] transition-colors duration-300"></div>
-              <span className="text-lg font-medium">Depoimentos</span>
+              <span className="text-base font-medium">Avaliações</span>
             </button>
             
             <button 
               onClick={() => scrollToSection('localizacao')}
-              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group"
+              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group py-2"
             >
               <div className="w-1 h-6 bg-transparent group-hover:bg-[#8D0301] transition-colors duration-300"></div>
-              <span className="text-lg font-medium">Escritórios</span>
+              <span className="text-base font-medium">Escritórios</span>
+            </button>
+            
+            <button 
+              onClick={() => scrollToSection('sobre')}
+              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group py-2"
+            >
+              <div className="w-1 h-6 bg-transparent group-hover:bg-[#8D0301] transition-colors duration-300"></div>
+              <span className="text-base font-medium">Sobre</span>
+            </button>
+            
+            <button 
+              onClick={() => scrollToSection('contato')}
+              className="flex items-center space-x-3 text-left text-gray-700 hover:text-[#8D0301] transition-colors duration-300 group py-2"
+            >
+              <div className="w-1 h-6 bg-transparent group-hover:bg-[#8D0301] transition-colors duration-300"></div>
+              <span className="text-base font-medium">Contato</span>
             </button>
 
             <hr className="border-gray-200" />
@@ -192,23 +240,23 @@ const Navbar = () => {
               href="https://wa.link/1rbn3r" 
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-gradient-to-r from-[#8D0301] to-[#AD0F0C] hover:from-[#AD0F0C] hover:to-[#8D0301] text-white px-6 py-4 rounded-lg transition-all duration-300 flex items-center justify-center space-x-3 shadow-lg"
+              className="bg-gradient-to-r from-[#8D0301] to-[#AD0F0C] hover:from-[#AD0F0C] hover:to-[#8D0301] text-white px-4 py-3 rounded-lg transition-all duration-300 flex items-center justify-center space-x-2 shadow-lg"
               onClick={() => setIsMobileMenuOpen(false)}
             >
-              <Phone className="h-5 w-5" />
-              <span className="font-semibold">Consulta WhatsApp</span>
+              <Phone className="h-4 w-4" />
+              <span className="font-medium text-sm">Consulta WhatsApp</span>
             </a>
 
             {/* Informações de Contato */}
-            <div className="pt-4 border-t border-gray-200">
-              <p className="text-sm text-gray-600 mb-2">Horário de Atendimento:</p>
-              <p className="text-sm font-medium text-gray-800">Segunda a Sexta</p>
-              <p className="text-sm text-gray-600">08:30 às 12:00 • 13:30 às 18:00</p>
+            <div className="pt-3 border-t border-gray-200">
+              <p className="text-xs text-gray-600 mb-1">Horário de Atendimento:</p>
+              <p className="text-xs font-medium text-gray-800">Segunda a Sexta</p>
+              <p className="text-xs text-gray-600">08:30 às 12:00 • 13:30 às 18:00</p>
             </div>
           </div>
 
           {/* Footer do Sidebar */}
-          <div className="absolute bottom-0 left-0 right-0 p-6 border-t border-gray-200 bg-gray-50">
+          <div className="absolute bottom-0 left-0 right-0 p-4 border-t border-gray-200 bg-gray-50">
             <p className="text-xs text-gray-500 text-center">
               Velasque & Osório Advogados Associados
             </p>

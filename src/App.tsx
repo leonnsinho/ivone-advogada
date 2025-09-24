@@ -15,11 +15,11 @@ function App() {
     <div className="min-h-screen">
       <Navbar />
       <Hero />
-      <About />
       <PracticeAreas />
       <Differentials />
       <Reviews />
       <Locations />
+      <About />
       <Contact />
       <Footer />
       <SocialButton />

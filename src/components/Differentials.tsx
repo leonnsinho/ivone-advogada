@@ -25,17 +25,16 @@ const Differentials = () => {
   ];
 
   return (
-    <section className="py-12 sm:py-16 md:py-20 bg-white">
+    <section id="diferenciais" className="py-12 sm:py-16 md:py-20 bg-white">
       <div className="container mx-auto px-4 sm:px-6">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12 sm:mb-14 md:mb-16">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-[#8D0301] mb-4 sm:mb-6 px-2">
-              Por Que Escolher Nossa Advocacia?
+              Por Que Escolher Nosso Escritório?
             </h2>
             <div className="w-16 sm:w-20 md:w-24 h-1 bg-[#AD0F0C] mx-auto mb-4 sm:mb-6"></div>
             <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto px-4 leading-relaxed">
-              Combinamos experiência, dedicação e estratégia para oferecer 
-              o melhor atendimento jurídico com foco nos seus resultados.
+              Combinamos experiência, dedicação e estratégia para oferecer o melhor atendimento, com foco na garantia dos seus direitos.
             </p>
           </div>
           
@@ -58,7 +57,7 @@ const Differentials = () => {
           <div className="text-center">
             <div className="bg-[#8D0301]/5 p-6 sm:p-8 max-w-4xl mx-auto rounded-lg">
               <h3 className="text-xl sm:text-2xl font-bold text-[#8D0301] mb-3 sm:mb-4 px-2">
-                Orientação Jurídica Abrangente
+                Orientação Jurídica
               </h3>
               <p className="text-base sm:text-lg text-gray-700 mb-4 sm:mb-6 px-2 leading-relaxed">
                 Nossa abordagem combina conhecimento técnico especializado com 

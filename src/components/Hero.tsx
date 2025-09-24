@@ -51,39 +51,39 @@ const Hero = () => {
     return () => clearInterval(interval);
   }, []);
   return (
-    <section className="relative min-h-screen flex items-center bg-gradient-to-br from-[#8D0301] via-[#71271B] to-[#AD0F0C] pt-16 md:pt-0">
+    <section id="inicio" className="relative py-28 sm:py-36 md:py-40 lg:py-20 lg:min-h-screen lg:flex lg:items-center bg-gradient-to-br from-[#8D0301] via-[#71271B] to-[#AD0F0C] pt-28 sm:pt-32 md:pt-24 lg:pt-16">
       <div className="absolute inset-0 bg-black/20"></div>
       
       <div className="container mx-auto px-4 sm:px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center text-white">
-          <div className="mb-6 md:mb-8">
+          
+          {/* Logo apenas em mobile */}
+          <div className="lg:hidden mb-6 sm:mb-8">
             <img 
               src="/logo1.png" 
-              alt="Ivone Teixeira Advogada" 
-              className="h-20 sm:h-24 md:h-28 w-auto mx-auto mb-4 md:mb-6 object-contain"
+              alt="Ivone Velasque Advogada" 
+              className="h-16 sm:h-20 w-auto mx-auto object-contain"
             />
           </div>
           
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold mb-4 md:mb-6 leading-tight px-2">
-            Defenda Seus
-            <span className="block text-white/90">Direitos</span>
+          <h1 className="text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-4 sm:mb-6 leading-tight px-2">
+            Advogado Trabalhista no Rio Grande do Sul
           </h1>
           
-          <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-6 md:mb-8 text-white/90 max-w-3xl mx-auto leading-relaxed px-4">
-            Especialista em <strong>Direito do Trabalho</strong>, <strong>Civil</strong> e <strong>da Saúde</strong>. 
-            Orientação jurídica abrangente com foco em resultados rápidos e eficazes.
+          <p className="text-sm xs:text-base sm:text-lg md:text-xl lg:text-2xl mb-6 sm:mb-8 text-white/90 max-w-3xl mx-auto leading-relaxed px-2 sm:px-4">
+            Foi Demitido ou Teve Seus Direitos Trabalhistas Desrespeitados? Somos Especialistas em Direito do Trabalho. Atuamos na defesa do trabalhador para garantir verbas rescisórias, horas extras, reconhecimento de vínculo, adicionais e indenizações devidas.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 md:gap-6 justify-center items-center px-4">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 md:gap-6 justify-center items-center px-2 sm:px-4 mb-6 sm:mb-8">
             <div className="relative w-full sm:w-auto">
               <a 
                 href="https://wa.link/1rbn3r" 
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-white text-[#8D0301] hover:bg-gray-100 px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold transition-all duration-300 flex items-center justify-center space-x-2 sm:space-x-3 rounded-lg sm:rounded-none w-full sm:w-auto"
+                className="bg-white text-[#8D0301] hover:bg-gray-100 px-4 sm:px-6 md:px-8 py-3 sm:py-4 text-sm sm:text-base md:text-lg font-semibold transition-all duration-300 flex items-center justify-center space-x-2 sm:space-x-3 rounded-lg w-full sm:w-auto"
               >
                 <WhatsAppIcon className="h-4 w-4 sm:h-5 sm:w-5 flex-shrink-0" />
-                <span className="text-center">Agendar Consulta via WhatsApp</span>
+                <span className="text-center">Fale Agora com um Advogado Especialista</span>
               </a>
               {isOnline && (
                 <div className="absolute -top-2 -right-2 sm:-top-3 sm:-right-3 bg-green-400 text-white text-xs font-medium px-2 py-1 rounded-full shadow-md whitespace-nowrap">
@@ -98,13 +98,12 @@ const Hero = () => {
             </div>
             
             <div className="text-white/80 text-center">
-              <p className="text-xs sm:text-sm">Atendimento personalizado</p>
-              <p className="font-semibold text-sm sm:text-base">Segunda a Sexta: 08:30 às 12:00</p>
-              <p className="font-semibold text-sm sm:text-base">13:30 às 18:00</p>
+              <p className="text-xs sm:text-sm">Atendimento personalizado, direto com Advogado Especialista.</p>
+              <p className="font-semibold text-xs sm:text-sm md:text-base">De segunda a sexta, das 8h às 18h.</p>
             </div>
           </div>
           
-          <div className="mt-8 md:mt-12 text-white/60 px-4">
+          <div className="text-white/60 px-2 sm:px-4">
             <p className="text-xs sm:text-sm">
               Formada em Ciências Jurídicas pela FURG • Sócia-fundadora Velasque & Osório Advogados
             </p>

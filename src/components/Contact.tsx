@@ -50,7 +50,7 @@ const WhatsAppIcon = ({ size = 24, className = "" }) => (
 
 const Contact = () => {
   return (
-    <section className="py-20 bg-gradient-to-br from-[#8D0301] via-[#71271B] to-[#AD0F0C] text-white">
+    <section id="contato" className="py-20 bg-gradient-to-br from-[#8D0301] via-[#71271B] to-[#AD0F0C] text-white">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
           <img 
@@ -60,12 +60,11 @@ const Contact = () => {
           />
           
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Precisa de Ajuda Jurídica?
+            Precisa de Ajuda?
           </h2>
           
           <p className="text-xl mb-8 text-white/90 leading-relaxed">
-            Não deixe suas dúvidas jurídicas sem resposta. Entre em contato agora 
-            e receba orientação especializada para resolver sua situação.
+            Não deixe suas dúvidas sem resposta. Entre em contato agora e receba orientação especializada para resolver a sua situação.
           </p>
           
           <div className="grid md:grid-cols-2 gap-6 mb-12">
@@ -76,7 +75,7 @@ const Contact = () => {
               className="bg-white text-[#8D0301] hover:bg-gray-100 py-6 px-8 transition-all duration-300 flex items-center justify-center space-x-3 text-lg font-semibold"
             >
               <WhatsAppIcon className="h-6 w-6" />
-              <span>Consulta Jurídica Imediata</span>
+              <span>Fale Agora com a Nossa Equipe.</span>
             </a>
             
             <a 

@@ -1,4 +1,4 @@
-// Ícones personalizados para cada área
+// Ícones personalizados
 const WorkIcon = ({ size = 64, className = "" }) => (
   <svg
     width={size}
@@ -10,43 +10,6 @@ const WorkIcon = ({ size = 64, className = "" }) => (
   >
     <path
       d="M20 7h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v3H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2zM10 4h4v3h-4V4zm8 15H6v-2h12v2zm0-5H6v-2h12v2zm0-5H6V7h12v2z"
-      fill="currentColor"
-    />
-  </svg>
-);
-
-const CivilIcon = ({ size = 64, className = "" }) => (
-  <svg
-    width={size}
-    height={size}
-    viewBox="0 0 24 24"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    className={className}
-  >
-    <path
-      d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
-      fill="currentColor"
-    />
-    <path
-      d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
-      fill="currentColor"
-      opacity="0.3"
-    />
-  </svg>
-);
-
-const HealthIcon = ({ size = 64, className = "" }) => (
-  <svg
-    width={size}
-    height={size}
-    viewBox="0 0 24 24"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    className={className}
-  >
-    <path
-      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
       fill="currentColor"
     />
   </svg>
@@ -70,24 +33,21 @@ const WhatsAppIcon = ({ size = 16, className = "" }) => (
 );
 
 const PracticeAreas = () => {
-  const areas = [
+  const workAreas = [
     {
-      icon: WorkIcon,
-      title: 'Direito do Trabalho',
-      description: 'Defesa completa dos direitos dos trabalhadores, incluindo reconhecimento de vínculo de emprego, verbas rescisórias, horas extras, diferenças salariais, desvio de função, rescisão indireta, adicional de insalubridade e periculosidade.',
-      highlights: ['Consultivo e Contencioso', 'Defesa dos Trabalhadores', 'Rescisões e Verbas']
+      title: 'Verbas e Rescisões',
+      description: 'Defesa em casos de demissão sem pagamento correto das verbas rescisórias. Inclui aviso prévio, 13º salário, férias, FGTS e multas trabalhistas.',
+      highlights: ['Verbas Rescisórias', 'Multas e Diferenças', 'Rescisão Indireta']
     },
     {
-      icon: CivilIcon,
-      title: 'Direito Civil',
-      description: 'Resolução de conflitos contratuais, direito do consumidor, questões familiares e sucessórias. Atuação em negociações e litígios com foco na melhor solução para o cliente.',
-      highlights: ['Conflitos Contratuais', 'Direito do Consumidor', 'Família e Sucessões']
+      title: 'Jornada e Salários',
+      description: 'Garantia do pagamento justo de horas extras, adicionais noturnos, insalubridade, periculosidade e equiparação salarial em caso de desvio de função.',
+      highlights: ['Horas Extras', 'Adicionais de Insalubridade/Periculosidade', 'Equiparação Salarial']
     },
     {
-      icon: HealthIcon,
-      title: 'Direito da Saúde',
-      description: 'Defesa dos direitos dos pacientes e consultoria especializada para profissionais e instituições de saúde. Erro médico, planos de saúde e regulamentação do setor.',
-      highlights: ['Direitos dos Pacientes', 'Consultoria Médica', 'Planos de Saúde']
+      title: 'Direitos Violados',
+      description: 'Atuação em situações de assédio moral, reconhecimento de vínculo de emprego, estabilidade e indenizações por danos morais e materiais.',
+      highlights: ['Assédio Moral', 'Reconhecimento de Vínculo', 'Indenizações']
     }
   ];
 
@@ -97,20 +57,19 @@ const PracticeAreas = () => {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-[#8D0301] mb-6">
-              Áreas de Especialização
+              Direito do Trabalho – Defesa do Trabalhador
             </h2>
             <div className="w-24 h-1 bg-[#AD0F0C] mx-auto mb-6"></div>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Atuação especializada com conhecimento técnico e experiência prática 
-              para garantir os melhores resultados em cada área do direito.
+              Atuamos de forma dedicada e firme na defesa dos trabalhadores que tiveram seus direitos violados. Conhecimento técnico e experiência prática para garantir que você receba tudo o que a lei assegura.
             </p>
           </div>
           
           <div className="grid md:grid-cols-3 gap-8">
-            {areas.map((area, index) => (
+            {workAreas.map((area, index) => (
               <div key={index} className="bg-white p-8 shadow-lg hover:shadow-xl transition-all duration-300">
                 <div className="text-center mb-6">
-                  <area.icon className="h-16 w-16 text-[#8D0301] mx-auto mb-4" />
+                  <WorkIcon className="h-16 w-16 text-[#8D0301] mx-auto mb-4" />
                   <h3 className="text-2xl font-bold text-gray-900 mb-3">
                     {area.title}
                   </h3>
@@ -136,7 +95,7 @@ const PracticeAreas = () => {
                   className="w-full bg-[#8D0301] hover:bg-[#AD0F0C] text-white py-3 px-6 transition-all duration-300 flex items-center justify-center space-x-2"
                 >
                   <WhatsAppIcon className="h-4 w-4" />
-                  <span>Consultar sobre esta área</span>
+                  <span>Fale com um Especialista</span>
                 </a>
               </div>
             ))}
