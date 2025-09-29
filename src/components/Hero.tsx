@@ -99,14 +99,12 @@ const Hero = () => {
             
             <div className="text-white/80 text-center">
               <p className="text-xs sm:text-sm">Atendimento personalizado, direto com Advogado Especialista.</p>
-              <p className="font-semibold text-xs sm:text-sm md:text-base">De segunda a sexta, das 8h às 18h.</p>
+              <p className="font-semibold text-xs sm:text-sm md:text-base">De segunda a sexta, das 08:30 às 12:00 e das 13:30 às 18:00.</p>
             </div>
           </div>
           
           <div className="text-white/60 px-2 sm:px-4">
-            <p className="text-xs sm:text-sm">
-              Formada em Ciências Jurídicas pela FURG • Sócia-fundadora Velasque & Osório Advogados
-            </p>
+            
           </div>
         </div>
       </div>

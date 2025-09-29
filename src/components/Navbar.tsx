@@ -123,7 +123,7 @@ const Navbar = () => {
               className="bg-[#8D0301] hover:bg-[#AD0F0C] text-white px-6 py-3 transition-all duration-300 flex items-center space-x-2"
             >
               <Phone className="h-4 w-4" />
-              <span>Consulta WhatsApp</span>
+              <span>Fale com um Especialista</span>
             </a>
           </div>
 
@@ -244,7 +244,7 @@ const Navbar = () => {
               onClick={() => setIsMobileMenuOpen(false)}
             >
               <Phone className="h-4 w-4" />
-              <span className="font-medium text-sm">Consulta WhatsApp</span>
+              <span className="font-medium text-sm">Fale com um Especialista</span>
             </a>
 
             {/* Informações de Contato */}

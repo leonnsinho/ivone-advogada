@@ -1,0 +1,43 @@
+{
+  "name": "Velasque & Osório Advogados",
+  "short_name": "Velasque Advogados",
+  "description": "Advogado trabalhista especialista em Rio Grande do Sul",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#8D0301",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/logo1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "law", "legal"],
+  "shortcuts": [
+    {
+      "name": "WhatsApp",
+      "short_name": "WhatsApp",
+      "description": "Entrar em contato via WhatsApp",
+      "url": "https://wa.link/1rbn3r",
+      "icons": [{ "src": "/logo1.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Telefone",
+      "short_name": "Telefone",
+      "description": "Ligar para o escritório",
+      "url": "tel:+5553323291920",
+      "icons": [{ "src": "/logo1.png", "sizes": "96x96" }]
+    }
+  ]
+}
