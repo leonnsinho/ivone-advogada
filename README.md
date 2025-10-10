@@ -12,4 +12,4 @@
 1. **Fazer Backup**: Execute `backup.bat`
 2. **Restaurar**: Execute `restaurar.bat`
 
-Sistema implementado em: 19/09/2025
+Sistema implementado em: 19/09/2025"# ivone-advogada" 
